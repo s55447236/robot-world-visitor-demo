@@ -1,7 +1,7 @@
 Robot World visitor demo / 机器人大世界游客体验版
 
 AGIBOT A3 Ultra T3.0 — https://github.com/AgibotTech/A3-A3U-robot-model/tree/4a7d69bd5d09a1d4f92e3954dcd60bfbb98d2a77/a3_ultra_t3d0
-License: Mulan PSL v2. Modified for this demo: upper body only, simplified meshes, finish details, joint poses and compression.
+License: Mulan PSL v2. Modified for this demo: hand cameras hidden, simplified meshes, finish details, joint poses and compression.
 木兰宽松许可证， 第2版
 
 2020年1月 http://license.coscl.org.cn/MulanPSL2
